@@ -1,0 +1,69 @@
+====================================================================
+          GPU & config.plist Selection Guide (Intel 6th–10th Gen)
+====================================================================
+
+[ Why you need to choose a config ]
+
+OpenCore only reads the file named config.plist in EFI/OC.
+This EFI includes several configs for different graphics setups.
+Check whether you use the iGPU or a dedicated GPU (and which model),
+then use the matching config.
+
+--------------------------------------------------------------------
+
+[ Configs included in this EFI ]
+
+  config.plist          dGPU (default): natively supported AMD GPUs, NVIDIA Kepler
+  config-igpu.plist     iGPU only: CPU integrated graphics, no dGPU installed
+  config-nootrx.plist   dGPU: RX 6x50, RX 6700 / 6700 XT / 6750 XT
+
+Apart from the graphics settings, these files are identical.
+
+--------------------------------------------------------------------
+
+[ GPU list ]
+
+• Use config.plist (default):
+  RX 460 / 470 / 480 / 560 / 570 / 580 / 590, Vega 56 / 64, Radeon VII,
+  RX 5500 / 5600 / 5700 series, RX 6600 / 6600 XT / 6800 / 6800 XT / 6900 XT,
+  and NVIDIA Kepler cards (GT 710 / 730, GTX 650–780; newer macOS needs OCLP).
+• Use config-nootrx.plist:
+  RX 6650 XT, RX 6700 / 6700 XT / 6750 XT, RX 6950 XT.
+  RX 6600 / 6800 / 6900 also work with this one.
+• Not supported: RX 6400 / 6500, RX 7000 series, and cards that need
+  spoofing such as RX 550 / 640.
+• Use config-igpu.plist: no dGPU installed, iGPU only.
+  CPUs ending in "F" (e.g. i5-9400F, i5-10400F) have no iGPU and cannot use it.
+
+--------------------------------------------------------------------
+
+[ BIOS & display connection ]
+
+• iGPU: connect the monitor to the motherboard's video output, set the
+  primary display to iGPU (IGFX) in BIOS, and set DVMT Pre-Allocated
+  to 64M or higher if the option exists.
+• dGPU: connect the monitor to the graphics card and set the primary
+  display to PEG / PCIe in BIOS.
+
+--------------------------------------------------------------------
+
+[ How to switch ]
+
+1. Open the EFI/OC folder.
+2. Rename the current config.plist to config-weg.plist (keep it as a backup).
+3. Rename the config you want to use to config.plist.
+   Example for iGPU: config-igpu.plist → config.plist
+4. Save and reboot.
+
+Note: switch BEFORE installing macOS, on both the USB installer's EFI
+and the EFI on your internal drive.
+
+--------------------------------------------------------------------
+
+[ FAQ ]
+
+• The iGPU config uses generic connector settings. On some motherboards
+  the HDMI / DP ports may need manual adjustment.
+• If your GPU is not listed above, this EFI does not have a matching config yet.
+
+====================================================================

@@ -1,0 +1,175 @@
+{
+  "repo": "MSI-Desktop-Intel-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Desktop",
+  "display_name": "MSI Desktop Intel",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for MSI Desktop Intel (22 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "intel",
+    "msi"
+  ],
+  "models": [
+    {
+      "rel": "台式机/Intel/MSI/B150",
+      "slug": "msi-b150-series-efi",
+      "title_en": "MSI B150 Series",
+      "folder": "MSI-B150-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/MSI/B250",
+      "slug": "msi-b250-series-efi",
+      "title_en": "MSI B250 Series",
+      "folder": "MSI-B250-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/MSI/B360",
+      "slug": "msi-b360-series-efi",
+      "title_en": "MSI B360 Series",
+      "folder": "MSI-B360-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/MSI/B365",
+      "slug": "msi-b365-series-efi",
+      "title_en": "MSI B365 Series",
+      "folder": "MSI-B365-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/MSI/B460",
+      "slug": "msi-b460-series-efi",
+      "title_en": "MSI B460 Series",
+      "folder": "MSI-B460-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/MSI/B560",
+      "slug": "msi-b560-series-efi",
+      "title_en": "MSI B560 Series",
+      "folder": "MSI-B560-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/MSI/B660",
+      "slug": "msi-b660-series-efi",
+      "title_en": "MSI B660 Series",
+      "folder": "MSI-B660-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/MSI/B75",
+      "slug": "msi-b75-series-efi",
+      "title_en": "MSI B75 Series",
+      "folder": "MSI-B75-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/MSI/B760",
+      "slug": "msi-b760-series-efi",
+      "title_en": "MSI B760 Series",
+      "folder": "MSI-B760-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/MSI/B85",
+      "slug": "msi-b85-series-efi",
+      "title_en": "MSI B85 Series",
+      "folder": "MSI-B85-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/MSI/H110",
+      "slug": "msi-h110-series-efi",
+      "title_en": "MSI H110 Series",
+      "folder": "MSI-H110-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/MSI/H410",
+      "slug": "msi-h410-series-efi",
+      "title_en": "MSI H410 Series",
+      "folder": "MSI-H410-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/MSI/H610",
+      "slug": "msi-h610-series-efi",
+      "title_en": "MSI H610 Series",
+      "folder": "MSI-H610-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/MSI/H77",
+      "slug": "msi-h77-series-efi",
+      "title_en": "MSI H77 Series",
+      "folder": "MSI-H77-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/MSI/Z270",
+      "slug": "msi-z270-series-efi",
+      "title_en": "MSI Z270 Series",
+      "folder": "MSI-Z270-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/MSI/Z370",
+      "slug": "msi-z370-series-efi",
+      "title_en": "MSI Z370 Series",
+      "folder": "MSI-Z370-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/MSI/Z390",
+      "slug": "msi-z390-series-efi",
+      "title_en": "MSI Z390 Series",
+      "folder": "MSI-Z390-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/MSI/Z490",
+      "slug": "msi-z490-series-efi",
+      "title_en": "MSI Z490 Series",
+      "folder": "MSI-Z490-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/MSI/Z590",
+      "slug": "msi-z590-series-efi",
+      "title_en": "MSI Z590 Series",
+      "folder": "MSI-Z590-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/MSI/Z690",
+      "slug": "msi-z690-series-efi",
+      "title_en": "MSI Z690 Series",
+      "folder": "MSI-Z690-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/MSI/Z790",
+      "slug": "msi-z790-series-efi",
+      "title_en": "MSI Z790 Series",
+      "folder": "MSI-Z790-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/MSI/Z97",
+      "slug": "msi-z97-series-efi",
+      "title_en": "MSI Z97 Series",
+      "folder": "MSI-Z97-Series",
+      "version": "1.0.8"
+    }
+  ]
+}

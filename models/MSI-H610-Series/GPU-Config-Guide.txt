@@ -1,0 +1,64 @@
+====================================================================
+          GPU & config.plist Selection Guide (Intel 11th–15th Gen)
+====================================================================
+
+[ Why you need to choose a config ]
+
+OpenCore only reads the file named config.plist in EFI/OC.
+This EFI includes several configs for different graphics setups.
+Check your dedicated GPU model, then use the matching config.
+
+--------------------------------------------------------------------
+
+[ Configs included in this EFI ]
+
+  config.plist          dGPU (default): RX 6600–6950 XT (NootRX)
+  config-weg.plist      dGPU: natively supported AMD GPUs (RX 400 / 500 / Vega / 5000), NVIDIA Kepler
+
+Apart from the graphics settings, these files are identical.
+
+macOS does not support the iGPU of 11th Gen and newer CPUs, so a dedicated
+GPU is required. On 500-series and newer motherboards, use a dGPU even
+with a 10th Gen CPU.
+
+--------------------------------------------------------------------
+
+[ GPU list ]
+
+• Use config.plist (default):
+  RX 6600 / 6600 XT / 6650 XT, RX 6700 / 6700 XT / 6750 XT,
+  RX 6800 / 6800 XT / 6900 XT / 6950 XT.
+• Use config-weg.plist:
+  RX 460 / 470 / 480 / 560 / 570 / 580 / 590, Vega 56 / 64, Radeon VII,
+  RX 5500 / 5600 / 5700 series,
+  and NVIDIA Kepler cards (GT 710 / 730, GTX 650–780; newer macOS needs OCLP).
+• Not supported: RX 6400 / 6500, RX 7000 series, and cards that need
+  spoofing such as RX 550 / 640.
+
+--------------------------------------------------------------------
+
+[ BIOS & display connection ]
+
+• Connect the monitor to the graphics card and set the primary display
+  to PEG / PCIe in BIOS.
+
+--------------------------------------------------------------------
+
+[ How to switch ]
+
+1. Open the EFI/OC folder.
+2. Rename the current config.plist to config-nootrx.plist (keep it as a backup).
+3. Rename the config you want to use to config.plist.
+   Example for RX 580: config-weg.plist → config.plist
+4. Save and reboot.
+
+Note: switch BEFORE installing macOS, on both the USB installer's EFI
+and the EFI on your internal drive.
+
+--------------------------------------------------------------------
+
+[ FAQ ]
+
+• If your GPU is not listed above, this EFI does not have a matching config yet.
+
+====================================================================
